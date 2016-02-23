@@ -13,6 +13,12 @@ Everything else it just copies into `_site` (which is gitignored).
 
 Markdown source lives in `crunch/` and images in `crunch/images`. Within a markdown file, this means you can just use relative links: `![alt text](images/descriptive-name-for-image.png)`.
 
+### adding to nav
+
+To get it to show up in the main navigation – the sidebar – add an entry to `_data/crunch/crunch_sidebar.yml`. It’s yaml. If your title contains a colon, quote the string.
+
+There is a block of the [topnav](https://github.com/Crunch-io/webdocs/blob/gh-pages/_data/crunch/crunch_topnav.yml) commented out that could provide a dropdown menu, to allow switching audiences or views of the site or whatever. 
+
 ### styles
 
 The majority of styling is in `css/theme-crunch.scss`; some is also in `customstyles.scss` for reasons of specificity (rather than rewrite to consolidate everything in theme-crunch, useful values have just been changed in customstyles). 
