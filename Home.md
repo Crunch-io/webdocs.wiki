@@ -15,6 +15,7 @@ For efficient development you’ll probably want a local jekyll. The [getting st
 1. Use [rvm](https://rvm.io/rvm/install): 
   `\curl -sSL https://get.rvm.io | bash`
 1. I had to uninstall-then-reinstall homebrew: 
+
   ```
   ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
   /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
