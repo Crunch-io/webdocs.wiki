@@ -17,6 +17,6 @@ Markdown source lives in `crunch/` and images in `crunch/images`. Within a markd
 
 The majority of styling is in `css/theme-crunch.scss`; some is also in `customstyles.scss` for reasons of specificity (rather than rewrite to consolidate everything in theme-crunch, useful values have just been changed in customstyles). 
 
-Both of these import `_sass/values.scss` which contains named values matching those used in Whaam. If you are looking for a shade of grey, look there and use a variable. Scss prefixes variables with $.
+Both of these import `_sass/values.scss` which contains named values matching those used in Whaam. If you are looking for a shade of grey, [look there](https://github.com/Crunch-io/webdocs/blob/gh-pages/_sass/values.scss) and use a variable. Scss prefixes variables with $.
 
 [Fontawesome](http://fortawesome.github.io/Font-Awesome/icons/) and [Glyphicon](http://getbootstrap.com/components/#glyphicons) icons are included and ‘just work’ (see [theme doc](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/mydoc_icons.html)).
