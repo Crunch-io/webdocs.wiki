@@ -24,3 +24,8 @@ For efficient development you’ll probably want a local jekyll. The [getting st
   `rvm install ruby-head`
 1. Install jekyll and deps.
   `gem install jekyll redcarpet pygments`
+
+## Knowledge base articles
+
+[Adding knowledge base articles](https://github.com/Crunch-io/webdocs/wiki/Adding-knowledge-base-articles)
+
