@@ -10,7 +10,7 @@ jekyll serve -w
 
 ### Getting up and running
 
-For efficient development you’ll probably want a local jekyll. The [getting started](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/mydoc_getting_started.html) guide is mostly helpful, but here are some notes from recent (Feb 2016) experience.
+For efficient development you’ll probably want a local jekyll. Here are the [instructions on GitHub](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/). This [getting started](http://idratherbewriting.com/documentation-theme-jekyll/) guide is mostly helpful, but here are some notes from recent (Feb 2016) experience.
 
 1. Use [rvm](https://rvm.io/rvm/install): 
   `\curl -sSL https://get.rvm.io | bash`
