@@ -1,6 +1,6 @@
 ## Template
 
-[The template](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html) is designed for multi-project multi-audience generation from common source. We currently only use one project/audience (`crunch`) but vestiges of multiple builds are left intact.
+[The template](http://idratherbewriting.com/documentation-theme-jekyll/) is designed for multi-project multi-audience generation from common source. We currently only use one project/audience (`crunch`) but vestiges of multiple builds are left intact.
 
 ## Local serve
 
